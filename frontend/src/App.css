@@ -1,0 +1,21 @@
+.container {
+  width: 80%;
+  margin: auto;
+  font-family: Arial;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #4caf50;
+  color: white;
+}
+
+td,
+th {
+  padding: 10px;
+}
