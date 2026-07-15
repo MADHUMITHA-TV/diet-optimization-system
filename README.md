@@ -1,4 +1,4 @@
-# 🥗 Diet Optimization System
+# Diet Optimization System
 
 A beginner-friendly **Full Stack Web Application** that demonstrates **Optimization Mathematics using Linear Programming**. The application finds the **minimum-cost combination of foods** that satisfies user-defined nutritional requirements.
 
@@ -216,47 +216,6 @@ backend/config.py
 
 ---
 
-## 📊 Sample Input
-
-```json
-{
-  "requirements": {
-    "calories": 2000,
-    "protein": 100,
-    "fat": 70
-  }
-}
-```
-
----
-
-## 📈 Sample Output
-
-```json
-{
-  "foods": [
-    {
-      "name": "Rice",
-      "quantity": 5.46
-    },
-    {
-      "name": "Egg",
-      "quantity": 12.83
-    },
-    {
-      "name": "Chicken",
-      "quantity": 0.04
-    }
-  ],
-  "totalCalories": 2000.0,
-  "totalProtein": 100.0,
-  "totalFat": 70.0,
-  "totalCost": 215.39
-}
-```
-
----
-
 ## 🎯 Learning Outcomes
 
 * Full Stack Application Development
@@ -267,17 +226,6 @@ backend/config.py
 * Linear Programming using PuLP
 * Mathematical Optimization
 * Client-Server Communication with Axios
-
----
-
-## 📌 Future Enhancements
-
-* Edit food details
-* Food category filtering
-* Nutrition charts
-* Authentication and user accounts
-* Save optimized diet history
-* Export optimization results as PDF
 
 ---
 
